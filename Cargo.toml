@@ -9,6 +9,6 @@ license = "0BSD"
 readme = "README.md"
 keywords = ["no_std", "vec", "retain", "drain", "drain_filter"]
 categories = ["no-std", "algorithms", "data-structures"]
-rust-version = "1.36.0"
+# rust-version = "1.36.0"
 
 [dependencies]
